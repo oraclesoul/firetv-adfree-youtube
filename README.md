@@ -7,6 +7,11 @@
 > ```
 > APKs are written to `smarttubetv/build/outputs/apk/ststable/debug/`. Most Fire TV sticks need the `armeabi-v7a` APK. YouTube may ask you to sign in to play videos (Settings > Accounts > Sign in, then enter the code at https://yt.be/activate).
 > Using third-party YouTube clients may violate YouTube's Terms of Service. Use at your own risk.
+>
+> **Also available from this repo's [Releases](../../releases) page:**
+> - **Android TV / Fire TV:** `SmartTube_stable_32.85_*.apk` (this repo's code).
+> - **Android phone (Android 6+, tested on 12):** `NewPipe_0.29.3_YouTubeStyle_android-phone.apk`, a NewPipe build with a YouTube-style look. Source code and build notes: https://github.com/oraclesoul/android-adfree-youtube
+> - **iPhone (iOS 18+):** see the iPhone/Yattee steps in the phone repo's README.
 
 [<img src="images/badge_fdroid.png" alt="Get it on F-Droid" height="80">](https://f-droid.org/packages/app.smarttube.fdroid/)
 [<img src="images/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/yuliskov/SmartTube/releases)
