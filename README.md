@@ -1,3 +1,13 @@
+> **Personal build of [SmartTube](https://github.com/yuliskov/SmartTube) for Fire TV / Android TV.**
+> The app source here is unmodified upstream SmartTube (GPL-3.0) at version 32.85; only this note was added. All credit goes to the original author and contributors.
+>
+> Build a debug APK (JDK 17, Android SDK 34, build-tools 30.0.3, NDK 21.0.6113669; clone with `--recurse-submodules`):
+> ```
+> gradlew :smarttubetv:assembleStstableDebug
+> ```
+> APKs are written to `smarttubetv/build/outputs/apk/ststable/debug/`. Most Fire TV sticks need the `armeabi-v7a` APK. YouTube may ask you to sign in to play videos (Settings > Accounts > Sign in, then enter the code at https://yt.be/activate).
+> Using third-party YouTube clients may violate YouTube's Terms of Service. Use at your own risk.
+
 [<img src="images/badge_fdroid.png" alt="Get it on F-Droid" height="80">](https://f-droid.org/packages/app.smarttube.fdroid/)
 [<img src="images/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/yuliskov/SmartTube/releases)
 
