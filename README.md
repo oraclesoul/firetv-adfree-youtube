@@ -1,5 +1,5 @@
 > **Personal build of [SmartTube](https://github.com/yuliskov/SmartTube) for Fire TV / Android TV.**
-> The app source here is unmodified upstream SmartTube (GPL-3.0) at version 32.85; only this note was added. All credit goes to the original author and contributors.
+> The app source here is unmodified upstream SmartTube (MIT) at version 32.85; only this note was added. All credit goes to the original author and contributors.
 >
 > Build a debug APK (JDK 17, Android SDK 34, build-tools 30.0.3, NDK 21.0.6113669; clone with `--recurse-submodules`):
 > ```
