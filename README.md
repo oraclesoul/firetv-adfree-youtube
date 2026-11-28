@@ -10,7 +10,7 @@
 >
 > **Also available from this repo's [Releases](../../releases) page:**
 > - **Android TV / Fire TV:** `SmartTube_stable_32.85_*.apk` (this repo's code).
-> - **Android phone (Android 6+, tested on 12):** `NewPipe-YouTubeStyle-0.29.3-android.apk`, a NewPipe build with a YouTube-style look. Source code and build notes: https://github.com/oraclesoul/android-adfree-youtube
+> - **Android phone (Android 6+, tested on 12):** `NewPipe-Style-0.29.3-android.apk`, a NewPipe build with a YouTube-style look. Source code and build notes: https://github.com/oraclesoul/android-adfree-youtube
 > - **iPhone (iOS 18+):** see the iPhone/Yattee steps in the phone repo's README.
 
 [<img src="images/badge_fdroid.png" alt="Get it on F-Droid" height="80">](https://f-droid.org/packages/app.smarttube.fdroid/)
